@@ -29,13 +29,16 @@
       "src": "efecanefee/bitirme_projesi_korteks",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 296828,
-        "JavaScript": 10512,
+        "TypeScript": 755032,
+        "Python": 352470,
+        "JavaScript": 11168,
         "HTML": 1523,
-        "Dockerfile": 569,
-        "CSS": 176
+        "Dockerfile": 1282,
+        "Mako": 656,
+        "Shell": 325,
+        "CSS": 269
       },
-      "commits": 10,
+      "commits": 20,
       "stars": 2
     },
     {
@@ -58,11 +61,10 @@
       "stars": 1
     }
   ],
-  "prs": 13,
+  "prs": 22,
   "calendar": {
-    "total": 129,
+    "total": 148,
     "weeks": [
-      0,
       0,
       0,
       0,
@@ -114,8 +116,9 @@
       6,
       0,
       69,
-      32
+      37,
+      14
     ]
   },
-  "updated": "2026-11-28T11:42:46.300Z"
+  "updated": "2026-11-29T11:54:34.095Z"
 }
