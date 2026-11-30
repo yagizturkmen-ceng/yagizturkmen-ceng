@@ -29,16 +29,16 @@
       "src": "efecanefee/bitirme_projesi_korteks",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 755032,
-        "Python": 352470,
-        "JavaScript": 11168,
-        "HTML": 1523,
-        "Dockerfile": 1282,
+        "TypeScript": 835633,
+        "Python": 456041,
+        "CSS": 17063,
+        "JavaScript": 11964,
+        "Dockerfile": 1615,
+        "HTML": 925,
         "Mako": 656,
-        "Shell": 325,
-        "CSS": 269
+        "Shell": 325
       },
-      "commits": 20,
+      "commits": 28,
       "stars": 2
     },
     {
@@ -46,24 +46,25 @@
       "src": "efecanefee/ingilizce-calisma-PACEORA-",
       "language": "Dart",
       "languages": {
-        "Dart": 1270126,
+        "Dart": 1324862,
         "JavaScript": 354754,
         "C++": 20947,
         "CMake": 10662,
         "HTML": 2686,
         "Kotlin": 1945,
         "Ruby": 1389,
+        "Python": 1193,
         "Swift": 900,
         "C": 734,
         "Objective-C": 38
       },
-      "commits": 67,
+      "commits": 74,
       "stars": 1
     }
   ],
-  "prs": 22,
+  "prs": 27,
   "calendar": {
-    "total": 148,
+    "total": 168,
     "weeks": [
       0,
       0,
@@ -116,9 +117,9 @@
       6,
       0,
       69,
-      37,
-      14
+      40,
+      31
     ]
   },
-  "updated": "2026-11-29T11:54:34.095Z"
+  "updated": "2026-11-30T13:36:29.268Z"
 }

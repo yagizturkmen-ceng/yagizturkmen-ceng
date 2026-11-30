@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#1a1b27" stroke="#2f334d"/>
 <text x="20" y="32" fill="#70a5fd" font-size="17" font-weight="600">Dil dağılımı (kod)</text>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="100.91 225.81" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="93.11 233.62" stroke-dashoffset="-100.91" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#9b4f96" stroke-width="20" stroke-dasharray="70.79 255.94" stroke-dashoffset="-194.02" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#f1e05a" stroke-width="20" stroke-dasharray="29.73 297.00" stroke-dashoffset="-264.80" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3572A5" stroke-width="20" stroke-dasharray="28.00 298.72" stroke-dashoffset="-294.53" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#565f89" stroke-width="20" stroke-dasharray="4.19 322.54" stroke-dashoffset="-322.54" transform="rotate(-90 250 112)"/>
-<rect x="20" y="53" width="10" height="10" rx="2" fill="#00B4AB"/><text x="36" y="62" fill="#a9b1d6" font-size="12">Dart · %30,9</text>
-<rect x="20" y="74" width="10" height="10" rx="2" fill="#3178c6"/><text x="36" y="83" fill="#a9b1d6" font-size="12">TypeScript · %28,5</text>
-<rect x="20" y="95" width="10" height="10" rx="2" fill="#9b4f96"/><text x="36" y="104" fill="#a9b1d6" font-size="12">C# · %21,7</text>
-<rect x="20" y="116" width="10" height="10" rx="2" fill="#f1e05a"/><text x="36" y="125" fill="#a9b1d6" font-size="12">JavaScript · %9,1</text>
-<rect x="20" y="137" width="10" height="10" rx="2" fill="#3572A5"/><text x="36" y="146" fill="#a9b1d6" font-size="12">Python · %8,6</text>
-<rect x="20" y="158" width="10" height="10" rx="2" fill="#565f89"/><text x="36" y="167" fill="#a9b1d6" font-size="12">Diğer · %1,3</text>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="99.06 227.67" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="93.65 233.08" stroke-dashoffset="-99.06" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#9b4f96" stroke-width="20" stroke-dasharray="66.62 260.11" stroke-dashoffset="-192.71" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#3572A5" stroke-width="20" stroke-dasharray="34.19 292.54" stroke-dashoffset="-259.32" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#f1e05a" stroke-width="20" stroke-dasharray="28.04 298.69" stroke-dashoffset="-293.51" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#565f89" stroke-width="20" stroke-dasharray="5.18 321.55" stroke-dashoffset="-321.55" transform="rotate(-90 250 112)"/>
+<rect x="20" y="53" width="10" height="10" rx="2" fill="#00B4AB"/><text x="36" y="62" fill="#a9b1d6" font-size="12">Dart · %30,3</text>
+<rect x="20" y="74" width="10" height="10" rx="2" fill="#3178c6"/><text x="36" y="83" fill="#a9b1d6" font-size="12">TypeScript · %28,7</text>
+<rect x="20" y="95" width="10" height="10" rx="2" fill="#9b4f96"/><text x="36" y="104" fill="#a9b1d6" font-size="12">C# · %20,4</text>
+<rect x="20" y="116" width="10" height="10" rx="2" fill="#3572A5"/><text x="36" y="125" fill="#a9b1d6" font-size="12">Python · %10,5</text>
+<rect x="20" y="137" width="10" height="10" rx="2" fill="#f1e05a"/><text x="36" y="146" fill="#a9b1d6" font-size="12">JavaScript · %8,6</text>
+<rect x="20" y="158" width="10" height="10" rx="2" fill="#565f89"/><text x="36" y="167" fill="#a9b1d6" font-size="12">Diğer · %1,6</text>
 </svg>
