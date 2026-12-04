@@ -12,7 +12,7 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="" /> Hakkımda
 
-Full-stack web ve C# / .NET alanlarında ürün geliştiren bir **Bilgisayar Mühendisliği öğrencisiyim**. Kurumsal bir IT envanter yönetim sistemini uçtan uca geliştirdim; kullanıcı arayüzünden REST API'ye, yetkilendirmeden raporlamaya kadar tüm katmanlarda sorumluluk aldım. Yapay zekâ destekli geliştirme ve **prompt engineering** iş akışlarımın merkezinde yer alıyor.
+Full-stack web ve arayüz alanlarında ürün geliştiren bir **Bilgisayar Mühendisliği öğrencisiyim**. Kurumsal bir IT envanter yönetim sistemini uçtan uca geliştirdim; kullanıcı arayüzünden REST API'ye, yetkilendirmeden raporlamaya kadar tüm katmanlarda sorumluluk aldım. Yapay zekâ destekli geliştirme ve **prompt engineering** iş akışlarımın merkezinde yer alıyor.
 
 
 <table>
