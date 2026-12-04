@@ -14,21 +14,6 @@
 
 Full-stack web ve C# / .NET alanlarında ürün geliştiren bir **Bilgisayar Mühendisliği öğrencisiyim**. Kurumsal bir IT envanter yönetim sistemini uçtan uca geliştirdim; kullanıcı arayüzünden REST API'ye, yetkilendirmeden raporlamaya kadar tüm katmanlarda sorumluluk aldım. Yapay zekâ destekli geliştirme ve **prompt engineering** iş akışlarımın merkezinde yer alıyor.
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32" alt="" /> Deneyim
-
-### 🏢 Yazılım Stajyeri · *IT Departmanı*
-**Kurumsal IT Varlık ve Envanter Yönetim Sistemi**
-
-- 🏗️ Şirketin donanım, yazılım lisansı, sarf malzemesi ve kullanıcı envanterini tek panelden yöneten web uygulamasını **sıfırdan tasarlayıp geliştirdim**.
-- 🖥️ Dashboard, varlık listesi/detay/form, lisans takibi, kullanıcı ve rol yönetimi, destek talebi (ticket) ve raporlama modüllerini hayata geçirdim.
-- 🔁 Uygulamayı **React + TypeScript** mimarisinden **Vue 3 + Vuetify + Pinia** mimarisine taşıyarak bakım ve genişletilebilirliği artırdım.
-- 🔐 **Node.js / Express** üzerinde JWT kimlik doğrulamalı, modüler CRUD yapısına sahip bir REST API geliştirdim.
-- 📄 Raporların **Word (.docx)** formatında dışa aktarımını, açık/koyu tema desteğini ve global arama özelliğini ekledim.
-- 🤖 Geliştirme sürecinde **prompt engineering** ile yapay zekâ destekli kod üretimi, refactoring ve dokümantasyon akışları kurarak teslim süresini kısalttım.
-
-**Kullanılan teknolojiler:** Vue 3 · Vuetify · Pinia · React · TypeScript · Node.js · Express · JWT · Vite
-
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="32" alt="" /> Öne çıkan projeler
 
 <table>
   <tr>
