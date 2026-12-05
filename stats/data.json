@@ -5,10 +5,11 @@
       "src": "yagizturkmen-ceng/automotion",
       "language": "C#",
       "languages": {
-        "C#": 925393,
+        "C#": 1031220,
+        "Python": 6707,
         "PowerShell": 5625
       },
-      "commits": 6,
+      "commits": 32,
       "stars": 1
     },
     {
@@ -62,9 +63,9 @@
       "stars": 1
     }
   ],
-  "prs": 31,
+  "prs": 47,
   "calendar": {
-    "total": 197,
+    "total": 260,
     "weeks": [
       0,
       0,
@@ -114,12 +115,12 @@
       0,
       0,
       2,
-      6,
+      8,
       0,
       69,
-      40,
-      60
+      42,
+      119
     ]
   },
-  "updated": "2026-12-04T04:14:29.399Z"
+  "updated": "2026-12-05T11:55:42.819Z"
 }
