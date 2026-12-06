@@ -61,6 +61,29 @@ Full-stack web ve arayüz alanlarında ürün geliştiren bir **Bilgisayar Mühe
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/yagizturkmen-ceng/itam-showcase">ITAM</a></h3>
+      <p>Kurumsal BT varlık yönetim sistemi: donanım envanteri, yazılım lisansları, OT cihazları, zimmet formları ve kanban helpdesk. JWT korumalı REST API, rol tabanlı erişim, Excel / PDF / Word dışa aktarma.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vuetify-1867C0?style=flat-square&logo=vuetify&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/yagizturkmen-ceng/BearLoop">BearLoop</a></h3>
+      <p>Huawei Watch GT4 için özgün sonsuz koşu oyunu. Bolu ormanlarında kaçan ayı yavrusu: üç şerit, engeller, bal toplama, güç artırıcılar ve her 700 puanda değişen sahneler. Platformdan bağımsız oyun motoru ve birim testleri.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HarmonyOS-CF0A2C?style=flat-square&logo=huawei&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/HML%20%2F%20CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      </p>
+    </td>
+  </tr>
 </table>
 
 ## <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Software_Tools.gif?raw=true" width="32" alt="" /> Kullandığım teknolojiler
