@@ -12,9 +12,9 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="" /> Hakkımda
 
-Beykent Üniversitesi'nde **Bilgisayar Mühendisliği** son sınıf öğrencisiyim. Fikri alıp çalışan, kullanılabilir bir ürüne dönüştürmeyi seviyorum: web'de Vue ve React ile arayüz, Node.js ile API; masaüstünde C# / .NET; mobilde Flutter; hatta bir akıllı saatte oyun.
+Beykent Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Full-Stack Developer'ım. Kullanıcı ihtiyaçlarını doğru analiz eden, ölçeklenebilir ve sürdürülebilir yazılım çözümleri geliştirmeye odaklanıyorum. Web, masaüstü, mobil ve giyilebilir platformlarda; arayüz tasarımından backend mimarisine, güvenlikten raporlamaya kadar ürün geliştirme sürecinin tüm aşamalarında sorumluluk alıyorum. Kurumsal ölçekte uçtan uca sistem geliştirme deneyimimi, takım projelerinde iş birliği ve yapay zekâ destekli modern geliştirme yaklaşımlarıyla birleştiriyorum. Halihazırda yeni projeler üzerinde çalışmaya devam ediyor, iş ve staj fırsatlarına açık bulunuyorum.
 
-Kurumsal bir BT varlık yönetim sistemini (**ITAM**) arayüzden REST API'ye, yetkilendirmeden raporlamaya kadar uçtan uca geliştirdim. Takım projelerinde yapay zekâ asistanlı öğrenci platformu **Korteks**'in ve İngilizce çalışma uygulaması **Paceora**'nın arayüz tarafında yer alıyorum. Yapay zekâ destekli geliştirme ve **prompt engineering**, hız ve kaliteyi birlikte yükselttiğim iş akışımın merkezinde.
+Final-year Computer Engineering student at Beykent University and Full-Stack Developer, focused on delivering scalable, maintainable software solutions grounded in a clear understanding of user needs. I take ownership across the full product lifecycle, from interface design and backend architecture to security and reporting, on web, desktop, mobile and wearable platforms. I combine hands-on experience building enterprise-grade systems end to end with strong collaboration in team projects and modern, AI-assisted development practices. I am currently working on new projects and am open to full-time and internship opportunities.
 
 
 <table>
