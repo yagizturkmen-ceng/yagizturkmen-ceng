@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#1a1b27" stroke="#2f334d"/>
 <text x="20" y="32" fill="#70a5fd" font-size="17" font-weight="600">Dil dağılımı (kod)</text>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="95.45 231.28" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="93.48 233.25" stroke-dashoffset="-95.45" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#9b4f96" stroke-width="20" stroke-dasharray="73.49 253.24" stroke-dashoffset="-188.93" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3572A5" stroke-width="20" stroke-dasharray="32.97 293.75" stroke-dashoffset="-262.41" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#f1e05a" stroke-width="20" stroke-dasharray="26.46 300.27" stroke-dashoffset="-295.38" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#565f89" stroke-width="20" stroke-dasharray="4.89 321.84" stroke-dashoffset="-321.84" transform="rotate(-90 250 112)"/>
-<rect x="20" y="53" width="10" height="10" rx="2" fill="#3178c6"/><text x="36" y="62" fill="#a9b1d6" font-size="12">TypeScript · %29,2</text>
-<rect x="20" y="74" width="10" height="10" rx="2" fill="#00B4AB"/><text x="36" y="83" fill="#a9b1d6" font-size="12">Dart · %28,6</text>
-<rect x="20" y="95" width="10" height="10" rx="2" fill="#9b4f96"/><text x="36" y="104" fill="#a9b1d6" font-size="12">C# · %22,5</text>
-<rect x="20" y="116" width="10" height="10" rx="2" fill="#3572A5"/><text x="36" y="125" fill="#a9b1d6" font-size="12">Python · %10,1</text>
-<rect x="20" y="137" width="10" height="10" rx="2" fill="#f1e05a"/><text x="36" y="146" fill="#a9b1d6" font-size="12">JavaScript · %8,1</text>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="91.56 235.17" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="89.67 237.05" stroke-dashoffset="-91.56" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#9b4f96" stroke-width="20" stroke-dasharray="70.47 256.26" stroke-dashoffset="-181.23" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#3572A5" stroke-width="20" stroke-dasharray="39.16 287.57" stroke-dashoffset="-251.70" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#f1e05a" stroke-width="20" stroke-dasharray="31.10 295.63" stroke-dashoffset="-290.86" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#565f89" stroke-width="20" stroke-dasharray="4.77 321.96" stroke-dashoffset="-321.96" transform="rotate(-90 250 112)"/>
+<rect x="20" y="53" width="10" height="10" rx="2" fill="#3178c6"/><text x="36" y="62" fill="#a9b1d6" font-size="12">TypeScript · %28,0</text>
+<rect x="20" y="74" width="10" height="10" rx="2" fill="#00B4AB"/><text x="36" y="83" fill="#a9b1d6" font-size="12">Dart · %27,4</text>
+<rect x="20" y="95" width="10" height="10" rx="2" fill="#9b4f96"/><text x="36" y="104" fill="#a9b1d6" font-size="12">C# · %21,6</text>
+<rect x="20" y="116" width="10" height="10" rx="2" fill="#3572A5"/><text x="36" y="125" fill="#a9b1d6" font-size="12">Python · %12,0</text>
+<rect x="20" y="137" width="10" height="10" rx="2" fill="#f1e05a"/><text x="36" y="146" fill="#a9b1d6" font-size="12">JavaScript · %9,5</text>
 <rect x="20" y="158" width="10" height="10" rx="2" fill="#565f89"/><text x="36" y="167" fill="#a9b1d6" font-size="12">Diğer · %1,5</text>
 </svg>

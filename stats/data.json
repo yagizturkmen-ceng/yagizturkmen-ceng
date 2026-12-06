@@ -5,11 +5,11 @@
       "src": "yagizturkmen-ceng/automotion",
       "language": "C#",
       "languages": {
-        "C#": 1041490,
+        "C#": 1041154,
         "Python": 6707,
         "PowerShell": 5625
       },
-      "commits": 80,
+      "commits": 82,
       "stars": 1
     },
     {
@@ -61,11 +61,23 @@
       },
       "commits": 74,
       "stars": 1
+    },
+    {
+      "name": "BearLoop",
+      "src": "yagizturkmen-ceng/BearLoop",
+      "language": "Python",
+      "languages": {
+        "Python": 111236,
+        "JavaScript": 84499,
+        "CSS": 1164
+      },
+      "commits": 28,
+      "stars": 1
     }
   ],
-  "prs": 61,
+  "prs": 62,
   "calendar": {
-    "total": 335,
+    "total": 397,
     "weeks": [
       0,
       0,
@@ -119,8 +131,8 @@
       69,
       42,
       146,
-      48
+      110
     ]
   },
-  "updated": "2026-12-06T11:51:30.501Z"
+  "updated": "2026-12-06T13:33:49.423Z"
 }
