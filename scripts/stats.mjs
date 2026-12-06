@@ -7,10 +7,16 @@ const NAME = 'Yağız Türkmen';
 // Profilde gösterilen projeler. Fork olanlarda commit ve diller orijinal repodan okunur.
 const PROJECTS = ['automotion', 'beytrium-v1.4', 'bitirme_projesi_korteks', 'ingilizce-calisma-PACEORA-', 'BearLoop'];
 
+// Kaynak kodu özel depoda olan projeler (workflow okuyamadığı için sabit veri).
+const PRIVATE_PROJECTS = [
+  { name: 'itam', src: 'yagizturkmen-ceng/itam', language: 'TypeScript', commits: 1, stars: 0,
+    languages: { TypeScript: 1285766, Vue: 614498, CSS: 194847, JavaScript: 62992, Python: 15263, HTML: 1015 } },
+];
+
 const T = { bg: '#1a1b27', border: '#2f334d', title: '#70a5fd', text: '#a9b1d6', accent: '#38bdae', icon: '#bf91f3', muted: '#565f89' };
 const LANG_COLORS = {
   'C#': '#9b4f96', TypeScript: '#3178c6', Dart: '#00B4AB', JavaScript: '#f1e05a', 'C++': '#f34b7d', C: '#555555',
-  CSS: '#663399', HTML: '#e34c26', Python: '#3572A5', Java: '#b07219', Kotlin: '#A97BFF', Swift: '#F05138',
+  CSS: '#663399', HTML: '#e34c26', Python: '#3572A5', Vue: '#41b883', Java: '#b07219', Kotlin: '#A97BFF', Swift: '#F05138',
   CMake: '#DA3434', Dockerfile: '#384d54', Diğer: '#565f89',
 };
 
@@ -38,6 +44,7 @@ async function collect() {
     const srcRepo = src === repo.full_name ? repo : await api(`/repos/${src}`);
     projects.push({ name, src, language: srcRepo.language || repo.language, languages, commits, stars: srcRepo.stargazers_count });
   }
+  projects.push(...PRIVATE_PROJECTS);
   const prs = (await api(`/search/issues?q=author:${USER}+type:pr`)).total_count;
   let calendar = null;
   if (token) try {
