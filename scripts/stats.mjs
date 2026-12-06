@@ -5,7 +5,7 @@ import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 const USER = 'yagizturkmen-ceng';
 const NAME = 'Yağız Türkmen';
 // Profilde gösterilen projeler. Fork olanlarda commit ve diller orijinal repodan okunur.
-const PROJECTS = ['automotion', 'beytrium-v1.4', 'bitirme_projesi_korteks', 'ingilizce-calisma-PACEORA-'];
+const PROJECTS = ['automotion', 'beytrium-v1.4', 'bitirme_projesi_korteks', 'ingilizce-calisma-PACEORA-', 'BearLoop'];
 
 const T = { bg: '#1a1b27', border: '#2f334d', title: '#70a5fd', text: '#a9b1d6', accent: '#38bdae', icon: '#bf91f3', muted: '#565f89' };
 const LANG_COLORS = {
