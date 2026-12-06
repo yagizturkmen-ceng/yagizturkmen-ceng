@@ -12,7 +12,9 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="" /> Hakkımda
 
-Full-stack web ve arayüz alanlarında ürün geliştiren bir **Bilgisayar Mühendisliği öğrencisiyim**. Kurumsal bir IT envanter yönetim sistemini uçtan uca geliştirdim; kullanıcı arayüzünden REST API'ye, yetkilendirmeden raporlamaya kadar tüm katmanlarda sorumluluk aldım. Yapay zekâ destekli geliştirme ve **prompt engineering** iş akışlarımın merkezinde yer alıyor.
+Beykent Üniversitesi'nde **Bilgisayar Mühendisliği** son sınıf öğrencisiyim. Fikri alıp çalışan, kullanılabilir bir ürüne dönüştürmeyi seviyorum: web'de Vue ve React ile arayüz, Node.js ile API; masaüstünde C# / .NET; mobilde Flutter; hatta bir akıllı saatte oyun.
+
+Kurumsal bir BT varlık yönetim sistemini (**ITAM**) arayüzden REST API'ye, yetkilendirmeden raporlamaya kadar uçtan uca geliştirdim. Takım projelerinde yapay zekâ asistanlı öğrenci platformu **Korteks**'in ve İngilizce çalışma uygulaması **Paceora**'nın arayüz tarafında yer alıyorum. Yapay zekâ destekli geliştirme ve **prompt engineering**, hız ve kaliteyi birlikte yükselttiğim iş akışımın merkezinde.
 
 
 <table>
