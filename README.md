@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:6a11cb,100:2575fc&text=Ya%C4%9F%C4%B1z%20T%C3%BCrkmen&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full-stack%20%E2%80%A2%20.NET%20%E2%80%A2%20Prompt%20Engineering&descAlignY=58&descSize=18" width="100%" alt="Yağız Türkmen" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:6a11cb,100:2575fc&text=Ya%C4%9F%C4%B1z%20T%C3%BCrkmen&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Computer%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Yağız Türkmen" />
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=600&color=7B5CFF&center=true&vCenter=true&width=620&lines=Fikirleri+%C3%A7al%C4%B1%C5%9Fan+%C3%BCr%C3%BCnlere+d%C3%B6n%C3%BC%C5%9Ft%C3%BCr%C3%BCyorum+%F0%9F%9A%80;Full-stack+Web+%E2%80%A2+C%23+%2F+.NET+%E2%80%A2+Vue+%26+React;Prompt+Engineering+%26+AI+destekli+geli%C5%9Ftirme+%F0%9F%A4%96" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=600&color=7B5CFF&center=true&vCenter=true&width=720&lines=%F0%9F%8F%97%EF%B8%8F+Designing+scalable%2C+maintainable+software+architectures;%E2%9A%A1+Turning+complex+requirements+into+reliable%2C+user-focused+products;%F0%9F%A7%A0+AI-assisted+development+%26+prompt+engineering;%F0%9F%92%BB+TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+C%23+%E2%80%A2+Python+%E2%80%A2+Dart+%E2%80%A2+Java+%E2%80%A2+C%2B%2B;%F0%9F%9B%A0%EF%B8%8F+Vue+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+.NET+%E2%80%A2+Flutter" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
