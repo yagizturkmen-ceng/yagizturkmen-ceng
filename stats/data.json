@@ -71,13 +71,28 @@
         "JavaScript": 84499,
         "CSS": 1164
       },
-      "commits": 28,
+      "commits": 29,
       "stars": 1
+    },
+    {
+      "name": "itam",
+      "src": "yagizturkmen-ceng/itam",
+      "language": "TypeScript",
+      "commits": 1,
+      "stars": 0,
+      "languages": {
+        "TypeScript": 1285766,
+        "Vue": 614498,
+        "CSS": 194847,
+        "JavaScript": 62992,
+        "Python": 15263,
+        "HTML": 1015
+      }
     }
   ],
   "prs": 62,
   "calendar": {
-    "total": 397,
+    "total": 399,
     "weeks": [
       0,
       0,
@@ -131,8 +146,8 @@
       69,
       42,
       146,
-      110
+      112
     ]
   },
-  "updated": "2026-12-06T13:33:49.423Z"
+  "updated": "2026-12-06T13:37:17.545Z"
 }
