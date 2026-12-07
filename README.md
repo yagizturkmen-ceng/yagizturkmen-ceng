@@ -21,7 +21,7 @@ Final-year Computer Engineering student at Beykent University and Full-Stack Dev
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/yagizturkmen-ceng/beytrium-v1.4">Beytrium</a></h3>
-      <p>Beykent Üniversitesi Bilimsel Araştırma ve Teknoloji Kulübü'nün topluluk platformu: etkinlikler, duyurular, profiller ve yönetim paneli.</p>
+      <p>Beykent Üniversitesi öğrencileri için topluluk platformu: etkinlikler, duyurular, profiller ve yönetim paneli. Neobrutalism tasarım, Vite tabanlı frontend ve Express backend ile e-posta iletişim formu.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -114,7 +114,7 @@ Final-year Computer Engineering student at Beykent University and Full-Stack Dev
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="Arduino" />
 </p>
 
-**🤖 Yapay zekâ ile geliştirme:** Claude · ChatGPT / Codex · Gemini · GitHub Copilot — prompt tasarımı, ajan tabanlı kodlama, otomatik dokümantasyon
+**🤖 Yapay zekâ ile geliştirme:** ChatGPT / Codex · Gemini · GitHub Copilot — prompt tasarımı, ajan tabanlı kodlama, otomatik dokümantasyon
 
 ## <img src="https://media.giphy.com/media/USUIWSteF8DJoc5Snd/giphy.gif" width="32" alt="" /> GitHub istatistikleri
 
