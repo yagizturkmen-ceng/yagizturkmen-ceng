@@ -77,12 +77,14 @@ Final-year Computer Engineering student at Beykent University and Full-Stack Dev
     </td>
     <td width="50%" valign="top">
       <h3>🐻 <a href="https://github.com/yagizturkmen-ceng/BearLoop">BearLoop</a></h3>
-      <p>Huawei Watch GT4 için özgün sonsuz koşu oyunu. Bolu ormanlarında kaçan ayı yavrusu: üç şerit, engeller, bal toplama, güç artırıcılar ve her 700 puanda değişen sahneler. Platformdan bağımsız oyun motoru ve birim testleri.</p>
+      <p>Huawei Watch GT4 için özgün, 3D görünümlü sonsuz koşu oyunu; gerçek saatte çalışıyor. Blender'da render edilmiş ayı, 10 kostüm, görevler, dükkân, başarımlar ve 4 tema. Platformdan bağımsız oyun motoru, saatin 48 KB sayfa sınırı için iki sayfalı mimari, GitHub Actions ile resmi HarmonyOS derlemesi ve 87 birim testi.</p>
       <p>
         <img src="https://img.shields.io/badge/HarmonyOS-CF0A2C?style=flat-square&logo=huawei&logoColor=white" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
         <img src="https://img.shields.io/badge/HML%20%2F%20CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" />
+        <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
       </p>
     </td>
   </tr>
