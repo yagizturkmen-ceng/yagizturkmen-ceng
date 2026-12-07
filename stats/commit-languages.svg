@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#1a1b27" stroke="#2f334d"/>
 <text x="20" y="32" fill="#70a5fd" font-size="17" font-weight="600">Commit’lere göre diller</text>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#9b4f96" stroke-width="20" stroke-dasharray="111.17 215.56" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="100.32 226.40" stroke-dashoffset="-111.17" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="75.92 250.81" stroke-dashoffset="-211.49" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3572A5" stroke-width="20" stroke-dasharray="39.32 287.41" stroke-dashoffset="-287.41" transform="rotate(-90 250 112)"/>
-<rect x="20" y="53" width="10" height="10" rx="2" fill="#9b4f96"/><text x="36" y="62" fill="#a9b1d6" font-size="12">C# · 82 commit</text>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#e34c26" stroke-width="20" stroke-dasharray="98.13 228.60" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="82.52 244.21" stroke-dashoffset="-98.13" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#f1e05a" stroke-width="20" stroke-dasharray="82.52 244.21" stroke-dashoffset="-180.65" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="63.56 263.16" stroke-dashoffset="-263.16" transform="rotate(-90 250 112)"/>
+<rect x="20" y="53" width="10" height="10" rx="2" fill="#e34c26"/><text x="36" y="62" fill="#a9b1d6" font-size="12">HTML · 88 commit</text>
 <rect x="20" y="74" width="10" height="10" rx="2" fill="#00B4AB"/><text x="36" y="83" fill="#a9b1d6" font-size="12">Dart · 74 commit</text>
-<rect x="20" y="95" width="10" height="10" rx="2" fill="#3178c6"/><text x="36" y="104" fill="#a9b1d6" font-size="12">TypeScript · 56 commit</text>
-<rect x="20" y="116" width="10" height="10" rx="2" fill="#3572A5"/><text x="36" y="125" fill="#a9b1d6" font-size="12">Python · 29 commit</text>
+<rect x="20" y="95" width="10" height="10" rx="2" fill="#f1e05a"/><text x="36" y="104" fill="#a9b1d6" font-size="12">JavaScript · 74 commit</text>
+<rect x="20" y="116" width="10" height="10" rx="2" fill="#3178c6"/><text x="36" y="125" fill="#a9b1d6" font-size="12">TypeScript · 57 commit</text>
 </svg>

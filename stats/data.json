@@ -3,13 +3,14 @@
     {
       "name": "automotion",
       "src": "yagizturkmen-ceng/automotion",
-      "language": "C#",
+      "language": "HTML",
       "languages": {
+        "HTML": 6653016,
         "C#": 1041154,
         "Python": 6707,
         "PowerShell": 5625
       },
-      "commits": 82,
+      "commits": 88,
       "stars": 1
     },
     {
@@ -22,7 +23,7 @@
         "CSS": 3113,
         "HTML": 631
       },
-      "commits": 4,
+      "commits": 5,
       "stars": 0
     },
     {
@@ -65,13 +66,14 @@
     {
       "name": "BearLoop",
       "src": "yagizturkmen-ceng/BearLoop",
-      "language": "Python",
+      "language": "JavaScript",
       "languages": {
-        "Python": 111236,
-        "JavaScript": 84499,
-        "CSS": 1164
+        "JavaScript": 218838,
+        "Python": 154339,
+        "CSS": 1835,
+        "TypeScript": 238
       },
-      "commits": 29,
+      "commits": 74,
       "stars": 1
     },
     {
@@ -90,9 +92,9 @@
       }
     }
   ],
-  "prs": 62,
+  "prs": 64,
   "calendar": {
-    "total": 399,
+    "total": 427,
     "weeks": [
       0,
       0,
@@ -141,13 +143,13 @@
       0,
       0,
       2,
-      8,
+      6,
       0,
       69,
-      42,
-      146,
-      112
+      40,
+      118,
+      172
     ]
   },
-  "updated": "2026-12-06T13:37:17.545Z"
+  "updated": "2026-12-07T13:01:20.918Z"
 }
