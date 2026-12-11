@@ -31,7 +31,7 @@
       "src": "efecanefee/bitirme_projesi_korteks",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 935917,
+        "TypeScript": 936063,
         "Python": 459398,
         "CSS": 17063,
         "JavaScript": 11964,
@@ -40,7 +40,7 @@
         "Mako": 656,
         "Shell": 325
       },
-      "commits": 51,
+      "commits": 52,
       "stars": 2
     },
     {
@@ -60,7 +60,7 @@
         "Objective-C": 38
       },
       "commits": 74,
-      "stars": 1
+      "stars": 2
     },
     {
       "name": "BearLoop",
@@ -94,7 +94,7 @@
   ],
   "prs": 64,
   "calendar": {
-    "total": 427,
+    "total": 428,
     "weeks": [
       0,
       0,
@@ -147,9 +147,9 @@
       0,
       69,
       40,
-      118,
+      119,
       172
     ]
   },
-  "updated": "2026-12-10T18:06:45.894Z"
+  "updated": "2026-12-11T19:29:49.888Z"
 }

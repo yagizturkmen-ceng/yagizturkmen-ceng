@@ -2,7 +2,7 @@
 <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#1a1b27" stroke="#2f334d"/>
 <text x="20" y="32" fill="#70a5fd" font-size="17" font-weight="600">Dil dağılımı (kod)</text>
 <circle cx="250" cy="112" r="52" fill="none" stroke="#e34c26" stroke-width="20" stroke-dasharray="161.37 165.36" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="63.95 262.77" stroke-dashoffset="-161.37" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="63.96 262.77" stroke-dashoffset="-161.37" transform="rotate(-90 250 112)"/>
 <circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="32.11 294.62" stroke-dashoffset="-225.32" transform="rotate(-90 250 112)"/>
 <circle cx="250" cy="112" r="52" fill="none" stroke="#9b4f96" stroke-width="20" stroke-dasharray="25.23 301.49" stroke-dashoffset="-257.43" transform="rotate(-90 250 112)"/>
 <circle cx="250" cy="112" r="52" fill="none" stroke="#3572A5" stroke-width="20" stroke-dasharray="15.48 311.24" stroke-dashoffset="-282.66" transform="rotate(-90 250 112)"/>
