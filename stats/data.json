@@ -10,7 +10,7 @@
         "Python": 6707,
         "PowerShell": 5625
       },
-      "commits": 88,
+      "commits": 100,
       "stars": 1
     },
     {
@@ -24,7 +24,7 @@
         "HTML": 631
       },
       "commits": 5,
-      "stars": 0
+      "stars": 1
     },
     {
       "name": "bitirme_projesi_korteks",
@@ -92,9 +92,9 @@
       }
     }
   ],
-  "prs": 64,
+  "prs": 69,
   "calendar": {
-    "total": 428,
+    "total": 445,
     "weeks": [
       0,
       1,
@@ -148,8 +148,8 @@
       40,
       119,
       172,
-      0
+      17
     ]
   },
-  "updated": "2026-12-13T17:36:39.854Z"
+  "updated": "2026-12-14T19:10:19.649Z"
 }
