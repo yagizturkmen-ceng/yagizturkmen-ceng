@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#1a1b27" stroke="#2f334d"/>
 <text x="20" y="32" fill="#70a5fd" font-size="17" font-weight="600">Dil dağılımı (kod)</text>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#e34c26" stroke-width="20" stroke-dasharray="154.08 172.65" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="61.07 265.66" stroke-dashoffset="-154.08" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#9b4f96" stroke-width="20" stroke-dasharray="38.85 287.87" stroke-dashoffset="-215.15" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="30.66 296.07" stroke-dashoffset="-254.00" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#3572A5" stroke-width="20" stroke-dasharray="14.79 311.94" stroke-dashoffset="-284.66" transform="rotate(-90 250 112)"/>
-<circle cx="250" cy="112" r="52" fill="none" stroke="#565f89" stroke-width="20" stroke-dasharray="27.28 299.44" stroke-dashoffset="-299.44" transform="rotate(-90 250 112)"/>
-<rect x="20" y="53" width="10" height="10" rx="2" fill="#e34c26"/><text x="36" y="62" fill="#a9b1d6" font-size="12">HTML · %47,2</text>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#e34c26" stroke-width="20" stroke-dasharray="153.90 172.82" stroke-dashoffset="0.00" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#3178c6" stroke-width="20" stroke-dasharray="61.00 265.73" stroke-dashoffset="-153.90" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#9b4f96" stroke-width="20" stroke-dasharray="39.18 287.55" stroke-dashoffset="-214.90" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#00B4AB" stroke-width="20" stroke-dasharray="30.62 296.10" stroke-dashoffset="-254.08" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#3572A5" stroke-width="20" stroke-dasharray="14.77 311.96" stroke-dashoffset="-284.71" transform="rotate(-90 250 112)"/>
+<circle cx="250" cy="112" r="52" fill="none" stroke="#565f89" stroke-width="20" stroke-dasharray="27.25 299.47" stroke-dashoffset="-299.47" transform="rotate(-90 250 112)"/>
+<rect x="20" y="53" width="10" height="10" rx="2" fill="#e34c26"/><text x="36" y="62" fill="#a9b1d6" font-size="12">HTML · %47,1</text>
 <rect x="20" y="74" width="10" height="10" rx="2" fill="#3178c6"/><text x="36" y="83" fill="#a9b1d6" font-size="12">TypeScript · %18,7</text>
-<rect x="20" y="95" width="10" height="10" rx="2" fill="#9b4f96"/><text x="36" y="104" fill="#a9b1d6" font-size="12">C# · %11,9</text>
+<rect x="20" y="95" width="10" height="10" rx="2" fill="#9b4f96"/><text x="36" y="104" fill="#a9b1d6" font-size="12">C# · %12,0</text>
 <rect x="20" y="116" width="10" height="10" rx="2" fill="#00B4AB"/><text x="36" y="125" fill="#a9b1d6" font-size="12">Dart · %9,4</text>
 <rect x="20" y="137" width="10" height="10" rx="2" fill="#3572A5"/><text x="36" y="146" fill="#a9b1d6" font-size="12">Python · %4,5</text>
-<rect x="20" y="158" width="10" height="10" rx="2" fill="#565f89"/><text x="36" y="167" fill="#a9b1d6" font-size="12">Diğer · %8,4</text>
+<rect x="20" y="158" width="10" height="10" rx="2" fill="#565f89"/><text x="36" y="167" fill="#a9b1d6" font-size="12">Diğer · %8,3</text>
 </svg>
